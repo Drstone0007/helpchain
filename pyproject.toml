@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "helpchain"
+version = "0.1.0"
+description = "Connected help-matching on Relate by Neo4j"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+    "relate-db==1.6.0",
+    "python-dotenv==1.0.1",
+]
+
+[project.scripts]
+helpchain = "helpchain.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["helpchain*"]
